@@ -1,5 +1,5 @@
 context:
-  version: "0.15.0"
+  version: "0.16.0"
   build_number: 0
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/xtensor-stack/xtensor-io/archive/${{ version }}.tar.gz
-  sha256: 8de6bbf58f79dce1ce56da6d79ac01d0f4110aa45d69ca39f40c1f557b55d488
+  sha256: 30dafd248128130537c8170894322dfcef234ed1f5c583fbea346d76e1901338
 
 build:
   number: ${{ build_number }}
@@ -22,7 +22,7 @@ requirements:
       then:
         - make
   host:
-    - xtensor >=0.27.0,<0.28
+    - xtensor >=0.28.0,<0.29
   run:
     # xtensor is header-only
     # it doesn't have a run_exports section
